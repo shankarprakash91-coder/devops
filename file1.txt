@@ -1,3 +1,7 @@
+<<<<<<< HEAD
 hi how are you mate 
 how much how many
 lets do this 
+=======
+hi this is shankar
+>>>>>>> branch2
